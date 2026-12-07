@@ -1,16 +1,78 @@
-# React + Vite
+# CareerMatch – Career Recommendation App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based frontend project designed to help users explore career opportunities based on their interests and experience.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+CareerMatch is a beginner-level React project developed to practise component-based development, state management, and building interactive user interfaces.
 
-## React Compiler
+The application focuses on helping users explore suitable career opportunities through a simple and user-friendly interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- Career preference form
+- Multiple career domains
+- Experience-level selection
+- Job recommendation interface
+- Job details section
+- Reusable React components
+- Responsive and user-friendly UI
+
+## Project Structure
+
+```text
+career-match/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── CareerForm.jsx
+│   │   ├── Header.jsx
+│   │   ├── JobCard.jsx
+│   │   ├── JobDetails.jsx
+│   │   └── Joblist.jsx
+│   ├── data/
+│   │   └── jobs.js
+│   ├── App.css
+│   ├── App.jsx
+│   └── main.jsx
+├── .gitignore
+├── package.json
+└── vite.config.js
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   `git clone https://github.com/Lakshita2004/career-match.git`
+
+2. Navigate to the project folder:
+
+   `cd career-match`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL displayed in your terminal.
+
+## Project Status
+
+This project is currently a frontend React application. Backend integration is not included in the current version.
+
+## Author
+
+Lakshita Talreja
